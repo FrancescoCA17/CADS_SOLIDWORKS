@@ -1,0 +1,430 @@
+<HTML>
+<HEAD>
+<font face= 'Arial'> 
+<font size= '1.5'> 
+</HEAD>
+<br> # Number of available cores=  16
+
+<br> # Requested number of threads=  16
+
+<br>
+ @@ Software FILL_B Release Time: 2024/9/17  19:50:10 @@
+
+<br>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<br> ** FILL_B Report/Record File **
+
+<BR>&nbsp;
+<br> Date/time : 2025/12/16  16:01:35
+<br> File path : C:\Users\franc\Desktop\REPOSITORIO\Diseño de Moldes\VASO-SHARED\Predeterminado\Predeterminado
+<br> Software type : x64
+<br>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<br>
+ @@@   Shell FILL-PACK Analysis V2025   MASTER_VER=33   BUILD_VER=1362    @@@ 
+<br>
+# FILL Analysis ...
+
+<br>
+<b>
+<br>
+ # Solver parameter information ......   
+</b>
+<br>
+
+
+<br>
+      40000 000 Coolant Input boundary condition need to be specified for all the cooling channels in order to run the cool analysis.
+      = 0.00e+00 <br>
+      41000 000 *Calculating Parameter in following*(There is no need to change)
+      = 0.00e+00 <br>
+      41001 000 (*)Quick-Fill Calculation
+      = 1.00e+00  (necessary)
+<br>
+      41101 000 Solver Type(1: AMG,  2: PCG-AMG)
+      = 1.00e+00  (necessary)
+<br>
+      41002 000 (*)Pressure/flow-rate relative error tolerance(1.E-4 ~ 1.E-2)
+      = 5.00e-03  (necessary)
+<br>
+      41003 000 (*)Melt-temp. error tolerance(0.01 ~ 1.)
+      = 1.00e-01 <br>
+      41004 000 (*)Pressure/flow-rate iteration relaxation factor(0.1 ~ 0.5)
+      = 4.00e-01  (necessary)
+<br>
+      41005 000 (*)Melt-temp. iteration relaxation factor(0.5 ~ 1.)
+      = 1.00e+00 <br>
+      41006 000 (*)Max. No. of non-linear iterations(40 ~ 100)
+      = 4.00e+01  (necessary)
+<br>
+      41007 000 (*)No. of thickness layers (10 ~ 16)
+      = 1.50e+01  (necessary)
+<br>
+      41008 000 Short shot (Factor of initial flow rate)
+      = 1.00e-02  (3.38e-04 Ounces/sec)
+<br>
+      41009 000 (#)Pressure/Velocity residual error criteria(1.E-4 ~ 1.E-2)
+      = 1.00e-03 <br>
+      41011 000 (#)Velocity field relaxation factor(0.1 ~ 1.0)
+      = 8.00e-01 <br>
+      41012 000 (#)Pressure correction relaxation factor(0.05 ~0.8)
+      = 2.00e-01 <br>
+      41013 000 (#)P/V field Max. iter. No.(40 ~ 100)
+      = 8.00e+01 <br>
+      41014 000 (#)Time acceleration factor during filling process(0.1 ~ 10.)
+      = 2.00e+00 <br>
+      41015 000 (#)Cell volume filled index during filling process(0.25 ~ 1.0)
+      = 7.50e-01  (necessary)
+<br>
+      41016 000 (#)Fiber calculation acceleration factor (1 ~ 5)
+      = 2.00e+00 <br>
+      41017 000 (#)Finite volume solver(1: Coupled, 2: Segregated)
+      = 2.00e+00 <br>
+      41018 000 (#)Mold temperature profile from COOL(1: Cycle Average, 2: Transient)
+      = 2.00e+00 <br>
+      41019 000 (#)Volume of Fluid (VoF) Algorithm(1: Direct, 2: Indirect, 3: CICSAM)
+      = 3.00e+00 <br>
+      41021 000 (#)Fiber Interaction Coefficient(0.0001 ~ 0.01.)
+      = 1.00e-03  (necessary)
+<br>
+      41022 000 Weld line face angle(90 ~ 150.)
+      = 1.50e+02 <br>
+      41023 000 Local profile resolution[X-Y Plot](1 ~ 3)
+      = 1.00e+00  (necessary)
+<br>
+      41024 000 (#)Core Material Tracking Algorithm(1: Implicit, 2: Explicit)
+      = 1.00e+00 <br>
+      41025 000 (#)Compressibility in Filling Stage(1: Yes, 0: No)
+      = 1.00e+00 <br>
+<b>
+<br>
+ # Geometric data information ......          
+</b>
+<br> Nsprue=1
+<br>
+<br>    Part Max. Extent= 12.10  cm (x: 9.499684  y: 12.100000  z: 9.499402)
+<br>    Number of Cell  = 29024 
+<br>    Number of Node  = 14514
+<br>
+<b>
+<br>
+ # Cool process condition ......
+</b>
+<br>
+<b>
+<br>
+ # Warp process condition ......
+</b>
+
+<br>
+<br>
+      33001 202 Ambient Temperature
+      = 3.00e+01  (8.60e+01 oF) (necessary)
+<br>
+      31018 000 Gravity Downward Direction(+/-(X,Y,Z): +/-(1,2,3))
+      = -2.00e+00  (necessary)
+<br>
+<b>
+<br>
+ # Fill-Pack process condition ......
+</b>
+
+     Domain number  1  with  1  injection system(s)
+
+<br>
+<br>
+      31001 101 Filling Time
+      = 3.94e-01  (necessary)
+<br>
+      31002 202 Main Material Melt Temperature
+      = 2.50e+02  (4.82e+02 oF) (necessary)
+<br>
+      31003 202 Mold Wall Temperature
+      = 4.00e+01  (1.04e+02 oF) (necessary)
+<br>
+      31004 203 Injection Pressure Limit
+      = 1.00e+02  (1.45e+04 psi) (necessary)
+<br>
+      31005 206 Flow Rate Limit
+      = 4.00e+02  (1.35e+01 Ounces/sec) (necessary)
+<br>
+      31006 001 Fill/Pack Switch Point (% Filled Volume)
+      = 1.00e+02  (necessary)
+<br>
+      31007 000 Post-filling (1: Yes, 0: No)
+      = 0.00e+00  (necessary)
+<br>
+      31008 101 Pressure Holding Time
+      = 2.01e+00  (necessary)
+<br>
+      31009 101 Total Time in Pack Stage
+      = 3.94e+00  (necessary)
+<br>
+      31010 000 Residual Stress Calculation (1: Yes, 0: No)
+      = 1.00e+00  (necessary)
+<br>
+      31011 000 Fiber Orientation Calculation (1: Yes, 0: No)
+      = 0.00e+00  (necessary)
+<br>
+      31012 000 Fiber % by Weight or Volume (1: Weight, 2: Volume)
+      = 1.00e+00  (necessary)
+<br>
+      31013 001 Fiber % (from 0 to 100)
+      = 0.00e+00  (necessary)
+<br>
+      31014 000 Co-Injection (1: Yes, 0: No)
+      = 0.00e+00  (necessary)
+<br>
+      31015 202 2nd Material Melt Temperature
+      = 2.30e+02  (4.46e+02 oF) (necessary)
+<br>
+      31016 000 Reactive Control Type (1: Conversion, 2: Time)
+      = 1.00e+00  (necessary)
+<br>
+      31017 001 Reactive Eject Conversion (x: 0 ~ 100, for Type "1")
+      = 8.00e+01  (necessary)
+<br>
+      31019 000 Multi general Gate Flow-rate/Press control (0: Equivalent, 1: Automatic)
+      = 1.00e+00  (necessary)
+<br>
+      31018 000 Gravity Downward Direction(+/-(X,Y,Z): +/-(1,2,3))
+      = -2.00e+00  (necessary)
+<br>
+      31023 000 Injection Domain
+      = 0.00e+00  (necessary)
+<br>
+      31024 000 Injection System
+      = 0.00e+00  (necessary)
+<br>
+      31025 000 Viscoelastic Birefringence Calculation (1: Yes, 0: No)
+      = 0.00e+00  (necessary)
+<br>
+      31027 000 Auto Filling Time (1: Yes, 0: No)
+      = 1.00e+00 <br>
+      31028 000 Auto Packing Time (1: Yes, 0: No)
+      = 1.00e+00 <br>
+      31033 000 Venting Analysis (1: Yes, 0: No)
+      = 0.00e+00  (necessary)
+<br>
+      31034 203 Cavity Initial Air Pressure
+      = 1.01e-01  (1.47e+01 psi) (necessary)
+<br>
+      31035 202 Cavity Initial Air Temperature
+      = 3.00e+01  (8.60e+01 oF) (necessary)
+<br>
+      31036 000 Gold Wire Analysis(1: Yes, 0: No)
+      = 0.00e+00  (necessary)
+<br>
+      31037 000 Mold-Melt Heat Transfer Coefficient  (1: Yes, 0: No)
+      = 0.00e+00  (necessary)
+<br>
+      31038 212 Mold-Melt Heat Transfer Coefficient : Filling stage
+      = 2.50e+03  (necessary)
+<br>
+      31039 212 Mold-Melt Heat Transfer Coefficient : Packing stage
+      = 2.50e+03  (necessary)
+<br>
+      31040 212 Mold-Melt Heat Transfer Coefficient : Detached stage(P=0)
+      = 2.50e+03  (necessary)
+<br>
+      31041 000 MicroCellular Calculation (1: Yes, 0: No)
+      = 0.00e+00  (necessary)
+<br>
+      31042 000 MicroCellular Material (1: N2 SCF, 2: CO2 SCF)
+      = 1.00e+00  (necessary)
+<br>
+      31043 001 MicroCellular Foaming Switch Point (% Filled Volume)
+      = 9.70e+01  (necessary)
+<br>
+      31044 001 MicroCellular SCF (Supercritical Fluid) Concentration Weight % (g-SCF/g-Resin)
+      = 5.00e-01  (necessary)
+<br>
+      31045 000 Crystallization Calculation (1: Yes, 0: No)
+      = 0.00e+00  (necessary)
+<br>
+      31046 000 Temperature Criteria for Short Shots (1: Yes, 0: No)
+      = 1.00e+00  (necessary)
+<br>
+      31047 202 Temperature Criteria for Short Shots
+      = 1.79e+02  (necessary)
+<br>
+      31048 204 Clamp Force Limit
+      = 1.00e+02  (necessary)
+<br>
+      31049 000 Suspension Particle Concentration Calculation (1: Yes, 0: No)
+      = 0.00e+00  (necessary)
+<br>
+      31050 203 2nd Material Injection Pressure Limit
+      = 1.00e+02  (1.45e+04 psi) (necessary)
+<br>
+      31051 206 2nd Material Injection Flow Rate Limit
+      = 1.94e+02  (6.56e+00 Ounces/sec) (necessary)
+<br>
+      31052 001 2nd Material Fill/Pack Switch Point (% Filled Volume)
+      = 1.00e+02  (necessary)
+<br>
+      31053 101 2nd Material Pressure Holding Time
+      = 1.00e+01  (necessary)
+<br>
+      31054 101 2nd Material Total Time in Pack Stage
+      = 2.00e+01  (necessary)
+<br>
+      31055 001 Initial Conversion (x: 0 ~ 100, for Type "1")
+      = 0.00e+00  (necessary)
+<br>
+<br>   /*===============================================================
+<br>    *	Flow-rate control type
+<br>    *	0: None (Pressure control will be used)
+<br>    *	1: abs. profile using max. mach. injection rate
+<br>    *		(X: % filled volume, Y: % of max. injection flow rate)
+<br>    *	2: rel. profile using specified filling time
+<br>    *		(X: % of filling time, Y: % of rel. flow rate)
+<br>    *(A). No. of profile points for screw speed control
+<br>    *(B). profile data for % volume or time
+<br>    *(C). profile data for % flow rate
+<br>    *==============================================================*/
+<br>     Filling flow rate profile (necessary)
+<br>     2 100
+<br>     A     6
+<br>     B    0.00   20.00   40.00   60.00   80.00  100.00
+<br>     C   20.00   20.00   20.00   20.00   20.00   20.00
+<br>
+<br>   /*===============================================================
+<br>    *	Pressure control type
+<br>    *	1: abs. profile to max. machine P
+<br>    *		(X: % of packing time, Y: % of max. machine pressure)
+<br>    *	2: relative profile to entrance P(F/P swich pt.)
+<br>    *		(X: % of packing time, Y: % of entrance pressure)
+<br>    *(A). No. of profile points for P control
+<br>    *(B). profile data for % packing time
+<br>    *(C). profile data for % pressure
+<br>    *==============================================================*/
+<br>     Packing pressure profile (necessary)
+<br>     2 100
+<br>     A    6
+<br>     B    0.00   20.00   40.00   60.00   80.00  100.00
+<br>     C   80.00   80.00   80.00   40.00   40.00   40.00
+<br>
+<br>   /*===============================================================
+<br>    *	Trasient mold wall temperature profile setting
+<br>    *	1: Mold wall temperature profile
+<br>    *		(X: % in filling time + total packing time, Y: Mold wall temperature)
+<br>    *(A). No. of profile points for mold wall T
+<br>    *(B). profile data for % (filling time + total packing time)
+<br>    *(C). profile data for mold wall T
+<br>    *==============================================================*/
+<br>     Transient mold wall temperature profile (option)
+<br>     2 100
+<br>     A     6
+<br>     B    0.00   20.00   40.00   60.00   80.00  100.00
+<br>     C   80.00   80.00   80.00   80.00   80.00   80.00
+<br>
+
+<br>
+ # Material data information ......                
+
+
+[First_Kind]
+<br>   Group_No                   =  1
+<br>   Material_No                =  1
+<br>   Material_Name              =  PP
+<br>   Product_Name               =  BASELL / MOPLEN HP648T       | 2.500000e+02     4.000000e+01     1.400000e+02 | Type:0
+
+<br>   Melt_Temp                  =  250.00
+<br>   Mold_Temp                  =  40.00
+<br>   Eject_Temp                 =  140.00
+<br>   Glass_Temp                 =  1  1.79e+02
+<br>   Specific_Heat              =  1  3.01e+07
+<br>   Conductivity               =  1  1.60e+04
+<br>   Viscosity                  =  7  5.53e+03  4.63e+02  0.00e+00  4.62e+00  1.78e+02  2.89e+05  3.24e-01
+<br>   Density                    =  13  1.32e+00  9.48e-04  7.11e+08  4.31e-03  1.20e+00  6.24e-04  1.02e+09  8.43e-03  4.52e+02  4.65e-09  1.18e-01  1.18e-01  7.33e-10
+<br>   Shear_Modulus              =  -1
+<br>                                 -1
+<br>   Thermal_Volume_Expans_Coeff=  2  1.30e-04  1.30e-04
+<br>   Young_Modulus              =  2  1.50e+10  1.50e+10
+<br>   Poisson_Ratio              =  2  3.80e-01  3.80e-01
+<br>   Curing_Kinetics            =  -1
+<br>   NoFlow_Temp                =  -1
+<br>   Melt_Flow_Rate_Index       =  1  72.00
+<br>   Fiber                      =  -1
+<br>   Max_Shear_Rate             =  1  101000.00
+<br>   Max_Shear_Stress           =  1  2450000.00
+<br>   MaxMin_MeltMold_Temp       =  4  2.80e+02  2.20e+02  6.00e+01  2.00e+01
+<br>   Stress_Optic_Coeff         =  -1
+<br>   Leonov_VE_Data             =  -1
+<br>   Leonov_VE_WLF              =  -1
+<br>   Parallel_Shear_Modulus     =  1  5.43e+09
+<br>   Crystallization_Kinetics   =  -1
+<br>   Data_Source                =  1   SIMPOE   
+<br>   Juncture_Loss_Coeff        =  -1
+<br>   Solid_Density				=  -1
+<br>   Cured_Density				=  -1
+<br>
+<br>
+ # Shell model processing ......
+<br>    Model Processing 1 ....
+<br>    Model Processing 2 ....
+<br>    Model Processing 3 ....
+<br>    Model Processing 4 ....
+<br>    Model Processing Complete 
+<br>   ** COOL results file 'filename.WL1/WL2/WL3'(Cycle Averaged Wall Temperature) does not exist
+<br>
+<br>   No. of Nodes...................= 14514
+<br>   Input Gate No. ................= 7259
+<br>   No. of Elements.................= 29024
+<br>       No. of Part Elements........= 29024
+<br>       No. of Sprue/Runner Elements= 0
+<br>    For Injection Domain: 
+<br>      Domain   volume              =  33.571 cm3 (  1.14 Ounces)
+<br>        Part   volume              =  33.571 cm3 (  1.14 Ounces)
+<br>        Runner volume              =   0.000 cm3 (  0.00 Ounces)
+<br>    Inlet flow rate                =  85.206 cm3/sec (  2.88 Ounces/sec)
+<br>
+ # FLOW ANALYSIS #
+<BR>&nbsp;
+<br>
+<br> FLOW Analysis Wall Time  : 178.06 sec
+<br>        Solver Wall Time  : 5.97 sec
+<br>        Other Wall Time   : 172.09 sec
+<br>
+<br> FLOW Analysis CPU Time   : 1451.80 sec
+<br>        Solver CPU Time   : 64.25 sec
+<br>        Other CPU Time    : 1387.55 sec
+<br>
+  Cooling time calculation ...
+<br>
+<b>
+<br>
+    Filling stage results summary : 
+
+<br> ------------------------------------------------------------------------------------------------
+<br>    11003 : X direction clamping force    = 3.789747e+01 Tonne (4.18e+01 Ton U.S)
+<br>    11004 : Y direction clamping force    = 2.208315e+01 Tonne (2.43e+01 Ton U.S)
+<br>    11005 : Z direction clamping force    = 3.791727e+01 Tonne (4.18e+01 Ton U.S)
+<br>    25001 : Required injection pressure   = 3.093153e+01 Mpa (4.49e+03 psi)
+<br>    Required pressure at end of fill(98% volume filled) = 3.039645e+01 MPa (4.41e+03 psi)
+<br>    25004 : Max. bulk temperature         = 2.504195e+02 oC  (4.83e+02 oF)
+<br>    25006 : Max. shear stress             = 2.511305e-01 Mpa (3.64e+01 psi)
+<br>    25007 : Max. shear rate               = 1.008027e+05 1/sec
+<br>    Filling end time                      = 0.393367
+<br>    Part mass at filling end            = 52.136080 g
+<br> ------------------------------------------------------------------------------------------------
+</b>
+<br>
+  ==========================
+<br>  Welding line calculation ...
+<br>  ==========================
+<br>
+# Filling stage has completed #
+<BR>&nbsp;
+<br> Total Wall Time     : 183.15 sec
+<br>    Solver Wall Time : 5.97 sec
+<br>    Other Wall Time  : 177.18 sec
+<br>
+<br> Total CPU Time      : 1455.72 sec
+<br>   Solver CPU Time   : 64.25 sec
+<br>   Other CPU Time    : 1391.47 sec
+<br> Report File - C:\Users\franc\Desktop\REPOSITORIO\Diseno de Moldes\VASO-SHARED\Predeterminado\Predeterminado.KD2
+<br>_______________________________________________________________________________
+
+<br>###  Shell FILL-PACK V2025 Analysis has Completed   ###
+</font> 
+</HTML>

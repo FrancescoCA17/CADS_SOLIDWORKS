@@ -1,0 +1,23 @@
+[Language= ENGLISH]
+ ## Summary of Simulation ##
+
+ Filling end at time=  0.393
+   Clamping force=  37.92 Tonne ( 41.78 Ton U.S)
+   Requiring injection pressure=  30.93 Mpa (4487.24 psi)
+   Max. temperature= -10000000273.00 oC (-18000000459.40 oF)
+   Max. temperature growth=   0.27 oC (  0.49 oF)
+   Max. volume shrinkage=  20.40 % 
+   Max. shear stress=   0.25 Mpa ( 36.43 psi)
+   Max. shear rate= 1.008027e+05 1/sec
+ Max. Cooling time=   1.37 sec
+ Max. Cooling end temperature= 398.60 oC (749.49 oF)
+
+
+ ## Design Advise ##
+ 2012.0
+ 2 
+ 71001  30.9  4487.24
+ 71002
+ 72005
+ 75001
+[EoF]
